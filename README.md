@@ -64,6 +64,3 @@ page, using the same address.
 - Deploy frontend somewhere public for the "Project URL" field
 - Record the 3-minute demo video
 - Write up Problem/Solution copy for the submission form
-
-Ask Claude to build the frontend next once you've deployed and have a real
-contract address to wire it to.
